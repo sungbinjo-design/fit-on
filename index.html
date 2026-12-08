@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#000000">
+  <meta name="description" content="FIT:ON — 해외 빈티지 통합검색 · 배송대행 플랫폼. 발표용 프로토타입.">
+  <title>FIT:ON — 패션의 스위치를 켜다</title>
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 80 60'%3E%3Crect width='80' height='60' fill='%23000'/%3E%3C/svg%3E">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="topbar">
+    <div class="wrap topbar-inner">
+      <span>해외 빈티지 통합검색 · 배송대행 플랫폼</span>
+      <nav class="topbar-links">
+        <a href="#/orders">주문 조회</a>
+        <span class="topbar-sep"></span>
+        <span class="topbar-demo">발표용 프로토타입 · 실제 결제 없음</span>
+      </nav>
+    </div>
+  </div>
+
+  <header class="site-header">
+    <div class="wrap header-inner">
+      <nav class="nav-left" aria-label="카테고리">
+        <button data-cat="재킷">Jackets</button>
+        <button data-cat="스웨트셔츠">Sweats</button>
+        <button data-cat="팬츠">Pants</button>
+      </nav>
+      <a class="logo" href="#/" aria-label="FIT:ON 홈" id="logo"></a>
+      <nav class="nav-right">
+        <button id="nav-search" aria-label="검색"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="m16 16 4.5 4.5"/></svg><span>Search</span></button>
+        <a href="#/orders" id="nav-orders"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 8h12l-1 12H7L6 8Z"/><path d="M9 8a3 3 0 0 1 6 0"/></svg><span>Orders</span><em id="order-count"></em></a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="app"></main>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <div class="foot-top">
+        <div class="foot-brand">
+          <div class="foot-logo" id="foot-logo"></div>
+          <p>패션의 스위치를 켜다.<br>새로운 스타일의 시작.</p>
+        </div>
+        <dl class="foot-meta">
+          <div><dt>Sourcing</dt><dd>eBay · Grailed<br>2nd STREET · RAGTAG</dd></div>
+          <div><dt>Countries</dt><dd>United States<br>Japan</dd></div>
+          <div><dt>Service</dt><dd>통합검색 · 원화 구매대행<br>국제배송 통합 관리</dd></div>
+          <div><dt>Note</dt><dd>상품 정보·실측·가격은<br>시연용 예시입니다.</dd></div>
+        </dl>
+      </div>
+      <div class="foot-bottom">
+        <span>© 2026 FIT:ON — Startup Campus CEO 2.0 · Team 7</span>
+        <span>Vintage, without borders.</span>
+      </div>
+    </div>
+  </footer>
+
+  <div id="toast" role="status" aria-live="polite"></div>
+  <script src="app.js"></script>
+</body>
+</html>
